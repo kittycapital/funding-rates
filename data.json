@@ -5,15 +5,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": -1.69945319796e-05,
-        "bitget": 2.2e-05,
+        "okx": 1.4451153122e-05,
+        "bitget": 9e-06,
         "gate": null,
         "kucoin": null,
-        "mexc": 5e-05,
-        "hyperliquid": 7.02648e-05,
+        "mexc": 3.8e-05,
+        "hyperliquid": 0.0001,
         "lighter": null
       },
-      "average": 3.13175670051e-05,
+      "average": 4.03627882805e-05,
       "sentiment": "neutral"
     },
     {
@@ -21,15 +21,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 9.0711141556e-06,
-        "bitget": 3e-05,
+        "okx": -4.4560184682e-05,
+        "bitget": -9.3e-05,
         "gate": null,
-        "kucoin": -4e-06,
-        "mexc": 2.9e-05,
-        "hyperliquid": 0.0001,
+        "kucoin": -6.5e-05,
+        "mexc": -1.5e-05,
+        "hyperliquid": 2.8904e-05,
         "lighter": null
       },
-      "average": 3.2814222831120005e-05,
+      "average": -3.7731236936400006e-05,
       "sentiment": "neutral"
     },
     {
@@ -37,15 +37,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 1.51260255247e-05,
-        "bitget": 7.6e-05,
+        "okx": 1.99658849639e-05,
+        "bitget": 7.1e-05,
         "gate": null,
-        "kucoin": 6.1e-05,
+        "kucoin": 0.0001,
         "mexc": null,
-        "hyperliquid": 6.63928e-05,
+        "hyperliquid": 2.79344e-05,
         "lighter": null
       },
-      "average": 5.4629706381175e-05,
+      "average": 5.4725071240975e-05,
       "sentiment": "neutral"
     },
     {
@@ -53,15 +53,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": -1.5923163149e-06,
-        "bitget": -2.2e-05,
+        "okx": -4.69681876738e-05,
+        "bitget": -7e-05,
         "gate": null,
-        "kucoin": -3.3e-05,
-        "mexc": -3.4e-05,
-        "hyperliquid": 1.52688e-05,
+        "kucoin": -3.5e-05,
+        "mexc": -2.8e-05,
+        "hyperliquid": -6.0384e-05,
         "lighter": null
       },
-      "average": -1.5064703262980003e-05,
+      "average": -4.807043753476e-05,
       "sentiment": "neutral"
     },
     {
@@ -69,15 +69,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 7.46205235836e-05,
-        "bitget": 6e-05,
+        "okx": -7.6663489709e-05,
+        "bitget": -8.6e-05,
         "gate": null,
-        "kucoin": 6.1e-05,
-        "mexc": 7.5e-05,
-        "hyperliquid": -6.8224e-06,
+        "kucoin": -6.9e-05,
+        "mexc": -7.9e-05,
+        "hyperliquid": -5.94552e-05,
         "lighter": null
       },
-      "average": 5.275962471672e-05,
+      "average": -7.40237379418e-05,
       "sentiment": "neutral"
     },
     {
@@ -85,15 +85,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 1.83107649599e-05,
-        "bitget": -4e-06,
+        "okx": -3.96511493832e-05,
+        "bitget": -2.7e-05,
         "gate": null,
-        "kucoin": -5e-05,
-        "mexc": 2.5e-05,
-        "hyperliquid": -4.17808e-05,
+        "kucoin": -5.8e-05,
+        "mexc": -4.3e-05,
+        "hyperliquid": -5.73784e-05,
         "lighter": null
       },
-      "average": -1.049400700802e-05,
+      "average": -4.5005909876639995e-05,
       "sentiment": "neutral"
     },
     {
@@ -101,15 +101,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": -0.0004515605628965,
-        "bitget": -0.000234,
+        "okx": -0.0002576767688554,
+        "bitget": -0.000294,
         "gate": null,
-        "kucoin": -0.000415,
-        "mexc": -0.000239,
-        "hyperliquid": -0.0003998216,
+        "kucoin": -0.00022,
+        "mexc": -0.00028,
+        "hyperliquid": -0.000348088,
         "lighter": null
       },
-      "average": -0.0003478764325793,
+      "average": -0.00027995295377108,
       "sentiment": "neutral"
     },
     {
@@ -117,15 +117,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 2.72415592514e-05,
-        "bitget": -1.3e-05,
+        "okx": -3.91160653496e-05,
+        "bitget": 8e-06,
         "gate": null,
-        "kucoin": 2.1e-05,
-        "mexc": -3.7e-05,
-        "hyperliquid": 4.26712e-05,
+        "kucoin": -5.4e-05,
+        "mexc": -4.9e-05,
+        "hyperliquid": -8.06592e-05,
         "lighter": null
       },
-      "average": 8.18255185028e-06,
+      "average": -4.2955053069920005e-05,
       "sentiment": "neutral"
     },
     {
@@ -133,15 +133,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 2.51369649806e-05,
-        "bitget": 4.1e-05,
+        "okx": -9.83431807973e-05,
+        "bitget": -4.9e-05,
         "gate": null,
         "kucoin": 0.0001,
-        "mexc": -5e-06,
-        "hyperliquid": 0.0001,
+        "mexc": -1e-06,
+        "hyperliquid": -6.59224e-05,
         "lighter": null
       },
-      "average": 5.222739299612e-05,
+      "average": -2.285311615946e-05,
       "sentiment": "neutral"
     },
     {
@@ -149,15 +149,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 2.90584266034e-05,
-        "bitget": 0.0001,
+        "okx": -0.0001782323316192,
+        "bitget": -0.000244,
         "gate": null,
-        "kucoin": 3.2e-05,
-        "mexc": 0.0001,
-        "hyperliquid": 0.0001,
+        "kucoin": -0.000149,
+        "mexc": -0.000127,
+        "hyperliquid": -8.41456e-05,
         "lighter": null
       },
-      "average": 7.221168532068e-05,
+      "average": -0.00015647558632384,
       "sentiment": "neutral"
     },
     {
@@ -181,15 +181,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": -2.11536310503e-05,
-        "bitget": 1.2e-05,
+        "okx": -9.65935366799e-05,
+        "bitget": -0.000106,
         "gate": null,
-        "kucoin": 9e-05,
-        "mexc": -6.6e-05,
-        "hyperliquid": -2.15128e-05,
+        "kucoin": -0.000119,
+        "mexc": -0.000139,
+        "hyperliquid": -0.0001690448,
         "lighter": null
       },
-      "average": -1.3332862100599993e-06,
+      "average": -0.00012592766733598,
       "sentiment": "neutral"
     },
     {
@@ -197,15 +197,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": -0.0001480036500371,
-        "bitget": -6.3e-05,
+        "okx": -7.25990227804e-05,
+        "bitget": -3.5e-05,
         "gate": null,
-        "kucoin": -0.000239,
+        "kucoin": -0.000168,
         "mexc": -9.2e-05,
-        "hyperliquid": 5.4604e-05,
+        "hyperliquid": -0.000114964,
         "lighter": null
       },
-      "average": -9.747993000742e-05,
+      "average": -9.651260455608e-05,
       "sentiment": "neutral"
     },
     {
@@ -213,15 +213,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": -0.0001053393796947,
-        "bitget": 0.0001,
+        "okx": -2.60840060169e-05,
+        "bitget": -2.9e-05,
         "gate": null,
-        "kucoin": 0.0001,
-        "mexc": -1.9e-05,
+        "kucoin": 2e-06,
+        "mexc": -8.9e-05,
         "hyperliquid": 0.0001,
         "lighter": null
       },
-      "average": 3.5132124061060004e-05,
+      "average": -8.416801203379995e-06,
       "sentiment": "neutral"
     },
     {
@@ -229,15 +229,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": -0.0001050672450355,
-        "bitget": -0.000164,
+        "okx": -7.57635881065e-05,
+        "bitget": -0.000119,
         "gate": null,
-        "kucoin": -3.2e-05,
-        "mexc": -6.1e-05,
-        "hyperliquid": -2.99384e-05,
+        "kucoin": -2.1e-05,
+        "mexc": -2.3e-05,
+        "hyperliquid": -8.14944e-05,
         "lighter": null
       },
-      "average": -7.840112900710002e-05,
+      "average": -6.40515976213e-05,
       "sentiment": "neutral"
     },
     {
@@ -245,15 +245,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": -7.03717804892e-05,
-        "bitget": -9.4e-05,
+        "okx": -8.31573158777e-05,
+        "bitget": -7.3e-05,
         "gate": null,
-        "kucoin": 1.3e-05,
-        "mexc": -6.4e-05,
-        "hyperliquid": -0.0002235208,
+        "kucoin": -6.9e-05,
+        "mexc": -0.000127,
+        "hyperliquid": -0.0002709744,
         "lighter": null
       },
-      "average": -8.777851609784e-05,
+      "average": -0.00012462634317554,
       "sentiment": "neutral"
     },
     {
@@ -261,15 +261,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 2.39764060329e-05,
-        "bitget": -1.5e-05,
+        "okx": -1.53661299815e-05,
+        "bitget": -2e-05,
         "gate": null,
-        "kucoin": -1.8e-05,
-        "mexc": -3e-06,
-        "hyperliquid": -4.8132e-05,
+        "kucoin": 0.0001,
+        "mexc": -1.2e-05,
+        "hyperliquid": -0.0002989016,
         "lighter": null
       },
-      "average": -1.203111879342e-05,
+      "average": -4.9253545996299995e-05,
       "sentiment": "neutral"
     },
     {
@@ -277,15 +277,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 3.54177107411e-05,
-        "bitget": 5e-05,
+        "okx": 0.0001,
+        "bitget": 9.5e-05,
         "gate": null,
-        "kucoin": -3e-05,
-        "mexc": -2.5e-05,
+        "kucoin": 3.5e-05,
+        "mexc": 0.0001,
         "hyperliquid": 0.0001,
         "lighter": null
       },
-      "average": 2.6083542148220002e-05,
+      "average": 8.6e-05,
       "sentiment": "neutral"
     },
     {
@@ -293,15 +293,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": -0.0002120121933639,
-        "bitget": -0.000266,
+        "okx": -8.11100828949e-05,
+        "bitget": -1.9e-05,
         "gate": null,
-        "kucoin": -7e-05,
-        "mexc": -0.000145,
-        "hyperliquid": -4.04472e-05,
+        "kucoin": 0.0001,
+        "mexc": -0.000131,
+        "hyperliquid": 0.0001,
         "lighter": null
       },
-      "average": -0.00014669187867278,
+      "average": -6.222016578980003e-06,
       "sentiment": "neutral"
     },
     {
@@ -309,15 +309,15 @@
       "rates": {
         "binance": null,
         "bybit": null,
-        "okx": 6.56683956478e-05,
-        "bitget": 0.0001,
+        "okx": 6.71135273059e-05,
+        "bitget": 4.8e-05,
         "gate": null,
         "kucoin": 0.0001,
-        "mexc": 5.3e-05,
+        "mexc": 4.1e-05,
         "hyperliquid": 0.0001,
         "lighter": null
       },
-      "average": 8.373367912956e-05,
+      "average": 7.122270546118001e-05,
       "sentiment": "neutral"
     }
   ],
@@ -373,5 +373,5 @@
       "type": "dex"
     }
   ],
-  "lastUpdated": "2026-12-13T20:32:29.522263Z"
+  "lastUpdated": "2026-12-14T23:46:30.160513Z"
 }
